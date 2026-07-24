@@ -1,0 +1,2 @@
+# The starter scripts use only Python's standard library.
+# Add approved project dependencies here when they become necessary.

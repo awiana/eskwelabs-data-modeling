@@ -1,0 +1,10 @@
+{
+  "gcp_project_id": "replace-with-approved-project-id",
+  "location": "asia-southeast1",
+  "raw_dataset": "eskwelabs_raw",
+  "staging_dataset": "eskwelabs_staging",
+  "analytics_dataset": "eskwelabs_analytics",
+  "looker_report_owner": "replace-with-company-account",
+  "currency_reporting_code": "PHP"
+}
+

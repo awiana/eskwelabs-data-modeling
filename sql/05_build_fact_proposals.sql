@@ -1,0 +1,37 @@
+-- BigQuery Standard SQL
+--
+-- INTENTIONAL SAFETY GATE
+--
+-- Do not build the final fact table until these are approved:
+-- 1. Grain of log_proposals
+-- 2. Grain of proposal_lxd_inputs
+-- 3. Official join key
+-- 4. Proposal version or line-item rule
+-- 5. Active/won/lost status source
+-- 6. Meaning of blank readiness
+--
+-- When approved, replace this file's TODO section with:
+--
+-- CREATE OR REPLACE TABLE
+--   `your-project-id.eskwelabs_analytics.fct_proposals` AS
+-- WITH
+-- current_log AS (
+--   -- Apply the approved versioning rule. If ROW_NUMBER is used, explain why
+--   -- the ORDER BY field reliably identifies the current record.
+-- ),
+-- unique_lxd AS (
+--   -- Produce at most one LXD row per approved join key.
+-- )
+-- SELECT
+--   -- Approved proposal_record_key,
+--   -- identifiers,
+--   -- dimensions,
+--   -- measures,
+--   -- readiness and status,
+--   -- source lineage
+-- FROM current_log AS l
+-- LEFT JOIN unique_lxd AS x
+--   ON /* approved join condition */;
+--
+-- Never uncomment a join using an unapproved key merely to finish the file.
+
